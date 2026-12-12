@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fit.aske.app",
+      "sha256_cert_fingerprints": [
+        "0C:DD:1C:D3:8D:89:69:83:53:33:7E:78:F8:49:4E:EB:2A:90:0C:D1:D4:9C:F3:D6:2C:07:8B:A2:83:26:CE:0C",
+        "E5:80:67:B3:37:BB:14:22:89:8F:82:B5:52:54:DD:78:30:10:97:FB:A6:69:2D:76:A1:00:B2:85:CF:01:7E:01"
+      ]
+    }
+  }
+]

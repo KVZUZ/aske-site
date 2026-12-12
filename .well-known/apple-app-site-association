@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7YN927NBHF.fit.aske.app"],
+        "components": [
+          { "/": "/r/*", "comment": "Routine partagée (mobile/docs/plan/PLAN_PARTAGE.md §5)" },
+          { "/": "/en/r/*", "comment": "Routine partagée, préfixe anglais" }
+        ]
+      }
+    ]
+  }
+}
